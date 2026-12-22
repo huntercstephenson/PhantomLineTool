@@ -151,7 +151,7 @@ public class PhantomLineTool implements ClientModInitializer {
 
 	private static void say(Minecraft mc, String text) {
 		if (mc.player != null) {
-			mc.player.displayClientMessage(Component.literal(text), true);
+			LOGGER.info("Phantom Line Tool: {}", text);
 		}
 	}
 
